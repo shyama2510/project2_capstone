@@ -1,0 +1,25 @@
+# Local terraform directory
+
+.terraform/
+
+
+
+# State files
+
+*.tfstate
+
+*.tfstate.backup
+
+
+
+# Variables that might contain secrets
+
+*.tfvars
+
+!terraform.tfvars.example
+
+
+
+# Log files
+
+*.log
